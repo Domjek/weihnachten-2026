@@ -21,6 +21,7 @@
   --gold-glow: rgba(243, 220, 153, 0.22);
 
   /* Textfarben */
+  --front-title-color: #fff8e2;
   --text-primary: #f7f4ec;
   --text-secondary: #dce4ee;
   --text-muted: rgba(236, 226, 200, 0.78);
@@ -307,7 +308,7 @@ body {
   font-weight: 500;
   letter-spacing: 0.2em;
   text-transform: uppercase;
-  color: var(--gold-light);
+  color: #faeab8;
   display: inline-flex;
   align-items: center;
   gap: 0.55em;
@@ -316,20 +317,18 @@ body {
 .front-title {
   margin: 0;
   font-family: var(--font-serif);
-  font-weight: 600;
+  font-weight: 700;
   font-size: clamp(1.35rem, 7.8cqi, 2.2rem);
   line-height: 1.15;
   letter-spacing: 0.01em;
-  background: linear-gradient(180deg, #fff6d8 0%, #e5be62 100%);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
+  color: var(--front-title-color);
+  text-shadow: 0 2px 16px rgba(243, 220, 153, 0.38), 0 1px 3px rgba(0, 0, 0, 0.45);
 }
 
 .artwork-frame {
   margin: 0;
   width: 100%;
-  aspect-ratio: 1024 / 571;
+  aspect-ratio: 1 / 1;
   border-radius: 12px;
   overflow: hidden;
   border: 1.5px solid rgba(232, 198, 112, 0.54);
